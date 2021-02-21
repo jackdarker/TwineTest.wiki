@@ -1,6 +1,7 @@
 Twine can compile storys with snowman but has no support for editing java script.
 
 Therefore I recommend:  
+* install node.js
 * get a free copy of visual studio code or a different editor that is helpful with javascript editing
 * install tweego
 * use Chapels Tweego setup to create a workingspace for your story

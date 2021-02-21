@@ -18,6 +18,20 @@ The second form will run the javascriptcode and then insert the result of the co
 So we can for our example simply write (assuming that we have created a variable playername in the object window.story.state.vars and assigned a value to it):  
     `"The players name is <%= window.story.state.vars.playername%>."`  
 
+The variable playername needs to be created and assigned somewhere before it is used.
+To do so I create a javascript-codefile game.js in folder src/scripts:  
+`"use strict";`  
+`window.gm = window.gm || {}; //creates object gm that is my collection of game related functions and variables`  
+`window.gm.initGame= function() {`  
+`var s = window.story.state; //s in template is window.story.state from snowman!`  
+`if (!s.vars) { //create storage of variables if not existing `  
+`s.vars = {`  
+` playername='Cyril' `   
+`};`  
+`}};`  
+In the first passage that is called, you then have to add the following to run initGame and initialise the variable:  
+<%window.gm.initGame()%>
+
 Note that the replacement can take place in any text defined in s story-passage. Not just in the text to display to the player, but also in the script and style attached to it:
 `<div class='<%= getClassToUse()%>' >`  
 `The players name is <%= window.story.state.vars.playername%>.`  

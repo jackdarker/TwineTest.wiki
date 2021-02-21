@@ -1,0 +1,33 @@
+This should be a growing list on how to solve certain story-coding-problems in Tweego/snowman:
+
+Most of those things are implemented in my test-game.
+
+Working with HTML/CSS
+* static styling with CSS
+* creating a sidebar for the mainscreen
+* Working with Javascript
+* Debugging your story
+
+Adding Media:
+* using images and other media
+* stacking multiple images to create a grafical scenery without coding
+* using canvas for drawing dynamic images
+* Links/Buttons and other interactives
+* using plain links in replacement of passage-links
+* expand a hidden info-text/image when clicking a link
+* executing an action before passage change
+* implementing a Back-mechanic for stacked sub-passages 
+
+Game-Save/-Load
+* using browser-storage for Game-save
+* using local filestorage for Game-save
+* creating a modal dialog similar to sugarcubes Save/Load-screen
+* proper restoring of game-objects from json 
+
+Common game-components
+* where to store game-state and game-functions
+* Snowman cheat sheet
+* creating inventory and items management
+* an outfit and equipment management
+* a Stats/Attributes- and Effects/States-System
+* (very basic) turnbased combat with text output 

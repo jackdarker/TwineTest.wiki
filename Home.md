@@ -1,8 +1,8 @@
 I will try to write some guides and link them here. I will do my best to write them in a way so that also people with little programming background find them useful.
 
-What is Twine and Interactive Fiction
+[What is twine and Interactive Fiction]
 
-An Example - Super Simple Story
+[An Example - Super Simple Story](https://github.com/jackdarker/TwineTest/wiki/Exampl.--SuperSimpleStory)
 
 What are Storyformats
 

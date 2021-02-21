@@ -1,0 +1,1 @@
+[Exampl. SuperSimpleStory](https://github.com/jackdarker/TwineTest/wiki/Exampl.--SuperSimpleStory)

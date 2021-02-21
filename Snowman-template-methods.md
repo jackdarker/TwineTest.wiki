@@ -1,0 +1,43 @@
+The main feature of snowman are template methods.
+
+Imagine you want to output a text on your webpage that states the name of the player. In a story-passage you have therefore something written like that:
+
+    "The players name is Ratchel."
+
+Maybe the player can enter any name when starting a game. So, you have to somehow modify this static text and for example replace Ratchel with a value stored in javascript variable.
+
+And this is where those template methods come into play.  
+There are actually 2 forms that look like that:
+
+`<% fooBar();fooMoo(); %>`  
+`<%= fooMoo()%>`  
+
+The first form will run the javascriptcode in between <% and %> as soon as the story-passage is rendered as html.  
+The second form will run the javascriptcode and then insert the result of the code into the rendered html right at the position where it is stated.  
+
+So we can for our example simply write (assuming that we have created a variable playername in the object window.story.state.vars and assigned a value to it):  
+    `"The players name is <%= window.story.state.vars.playername%>."`  
+
+Note that the replacement can take place in any text defined in s story-passage. Not just in the text to display to the player, but also in the script and style attached to it:
+`<div class='<%= getClassToUse()%>' >`  
+`The players name is <%= window.story.state.vars.playername%>.`  
+`</div>`  
+`<script> `  
+`function foo() { setPlayerName(<%='Cyril'%>); }`  
+`foo();`  
+`</script>`  
+
+In this example the class used to style the <div> will be set by calling the function getClassToUse.
+
+And in the script the content of the function defined there will be set also before the page is rendered. Because there is not just the function definiton but also a line stating foo(), the function will be called automatically when rendering the page. Please note that in this example it would be also valid to not define and call foo at all and just writing the bare <%setPlayerName('Cyril');%> inside the script. This would have the same effect.
+
+So, the templated methods give us an easy way to dynamical create html including possibilities to modify its styling - before rendering the page.
+
+If you check the example above you will find a design-flaw related to the execution-flow of the replacement:
+
+when the passage is activated, the storyformat will run its duty and execute and replace the templates in the passage-text
+then the passage-text is send to the browser-renderer which interpretes the html and executes the scripts in it 
+In our example this means:
+the storyformat will search for templates from top to bottom and will execute their code in that order
+the function foo is executed when the page is shown
+but at this moment the playername in the output-line was already replaced. So you will get the name before the execution of foo !

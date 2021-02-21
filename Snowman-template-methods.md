@@ -49,9 +49,9 @@ So, the templated methods give us an easy way to dynamical create html including
 
 If you check the example above you will find a design-flaw related to the execution-flow of the replacement:
 
-when the passage is activated, the storyformat will run its duty and execute and replace the templates in the passage-text
-then the passage-text is send to the browser-renderer which interpretes the html and executes the scripts in it 
-In our example this means:
-the storyformat will search for templates from top to bottom and will execute their code in that order
-the function foo is executed when the page is shown
-but at this moment the playername in the output-line was already replaced. So you will get the name before the execution of foo !
+When the passage is activated, the storyformat will run its duty and execute and replace the templates in the passage-text.  
+Then the passage-text is send to the browser-renderer which interpretes the html and executes the scripts in it.   
+In our example this means:  
+* the storyformat will search for templates from top to bottom and will execute their code in that order
+* the function foo is executed when the page is shown
+* but at this moment the playername in the output-line was already replaced. So you will get the name before the execution of foo !

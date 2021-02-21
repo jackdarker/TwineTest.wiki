@@ -14,7 +14,7 @@ Adding Media:
 * using canvas for drawing dynamic images
 * Links/Buttons and other interactives
 * using plain links in replacement of passage-links
-* expand a hidden info-text/image when clicking a link
+* [expand a hidden info-text/image when clicking a link](https://github.com/jackdarker/TwineTest/wiki/Working-with-links-buttons)
 * executing an action before passage change
 * implementing a Back-mechanic for stacked sub-passages 
 

@@ -27,7 +27,6 @@ Game-Save/-Load
 
 Common game-components
 * where to store game-state and game-functions
-* Snowman cheat sheet
 * creating inventory and items management
 * an outfit and equipment management
 * a Stats/Attributes- and Effects/States-System

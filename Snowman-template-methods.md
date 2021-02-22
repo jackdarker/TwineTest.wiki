@@ -1,10 +1,9 @@
 The main feature of snowman are template methods.
 
-Imagine you want to output a text on your webpage that states the name of the player. In a story-passage you have therefore something written like that:
+Imagine you want to output a text on your webpage that states the name of the player. In a story-passage you have therefore something written like that:   
+    "The players name is Ratchel."   
 
-    "The players name is Ratchel."
-
-Maybe the player can enter any name when starting a game. So, you have to somehow modify this static text and for example replace Ratchel with a value stored in javascript variable.
+But maybe the player can enter any name when starting a game. So you have to somehow modify this static text and for example replace Ratchel with a value stored in javascript variable.
 
 And this is where those template methods come into play.  
 There are actually 2 forms that look like that:
@@ -31,6 +30,10 @@ To do so I create a javascript-codefile game.js in folder src/scripts:
 `}};`  
 In the first passage that is called, you then have to add the following to run initGame and initialise the variable:  
 <%window.gm.initGame()%>
+
+**As a rule of mine**:
+* I create (simple & global) game variables in window.story.state. Because this will be written to a save-game/history automatically.
+* I create (reused) game-functions and objects in window.gm. See [here] why objects are not created in window.story.state and why I use (mostly) static functions.
 
 Note that the replacement can take place in any text defined in s story-passage. Not just in the text to display to the player, but also in the script and style attached to it:
 `<div class='<%= getClassToUse()%>' >`  

@@ -23,7 +23,7 @@ Game-Save/-Load
 * using browser-storage for Game-save
 * using local filestorage for Game-save
 * creating a modal dialog similar to sugarcubes Save/Load-screen
-* proper restoring of game-objects from json 
+* [restoring game-objects from json](https://github.com/jackdarker/TwineTest/wiki/Restoring-objects-from-Json) 
 
 Common game-components
 * where to store game-state and game-functions

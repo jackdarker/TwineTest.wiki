@@ -17,7 +17,7 @@ Adding Media:
 * [expand a hidden info-text/image when clicking a link](https://github.com/jackdarker/TwineTest/wiki/Working-with-links-buttons)
 * [Using CSS animations](https://github.com/jackdarker/TwineTest/wiki/Using-CSS-animation)
 * executing an action before passage change
-* implementing a Back-mechanic for stacked sub-passages 
+* [implementing a Back-mechanic for stacked sub-passages](https://github.com/jackdarker/TwineTest/wiki/implementing-a-Back-mechanic-for-stacked-sub-passages) 
 
 Game-Save/-Load
 * [using browser-storage for Game-save](https://github.com/jackdarker/TwineTest/wiki/using-browser-storage-for-Game-save)

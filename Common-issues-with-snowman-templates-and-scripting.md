@@ -28,7 +28,7 @@ Conclusion: if you need to call functions from template method, they have to be 
 This is often related to some issue inside passage scripts. Try to use debugger to pinpoint which.
 
 One unobvious reason can be that you added scripts to your passage and their are some complete empty lines inside.
-When the tweego compiler processes the passage, it seems to sometimes insert <p></p> here. Which of course will mess up the scripts.
+When the tweego compiler processes the passage, it seems to sometimes insert `<p></p>` here. Which of course will mess up the scripts.
  
 ## Other ways to create dynamic pages 
 Run script on page load, get a parent DOM-node and add html elements by using innerHtml or outerHtml. 

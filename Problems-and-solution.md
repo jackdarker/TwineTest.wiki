@@ -20,7 +20,7 @@ Adding Media:
 * implementing a Back-mechanic for stacked sub-passages 
 
 Game-Save/-Load
-* using browser-storage for Game-save
+* [using browser-storage for Game-save](https://github.com/jackdarker/TwineTest/wiki/using-browser-storage-for-Game-save)
 * using local filestorage for Game-save
 * creating a modal dialog similar to sugarcubes Save/Load-screen
 * [restoring game-objects from json](https://github.com/jackdarker/TwineTest/wiki/Restoring-objects-from-Json) 

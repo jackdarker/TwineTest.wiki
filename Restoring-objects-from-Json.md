@@ -48,7 +48,7 @@ Most of the other required funtionality is implemented in window.storage:
 In my code you will see that classes are composed from other classes and therefor refereing in a tree like manner:  
 Character->Inventory->Item   
 No problem so far.  
-But sometimes subcomponents need to know about their containers, f.e. the Item needs to know who is using them. Therefore they might refer backwards:
+But sometimes subcomponents need to know their containers, f.e. the Item needs to know who is using them. Therefore they might refer backwards:
 Item->Inventory->Character   
 
 `class Character{`  
@@ -67,8 +67,38 @@ My actual workaround is to not have a variable parent refering to object but a g
 `class Character{`  
 `constructor(){ `
 `   this.Inv = new Inventory();`   
-`   this.Inv._parent = (function(me){ return function(){return me;}}(this));`   
+`   this.Inv._parent = (function(me){ return function(){return me;}}(this)); //append a function to detect parent`   
 `  }  `
 `}`  
 
 When the Json is parsed, the constructor of Character is called, setting up the Inventory properly. And then the Reviver is merging the previously recreated inventory data into this object.
+
+But there is a footangle again - we need to be aware of the order of constructor calls. The object hierarchy is recreated from inside out. 
+For my composition of objects Character->Inventory->Item, the parsing process is like following:
+*  call fromJson for each element of Item 
+*  call fromJson for whole Item, this will call Item-constructor and merge already extracted data into the object
+*  since Item._parent was a function, its not contained in json and will NOT be recreated !
+*  call fromJson for each element of Inventory (to restore the list)
+*  call from Json for Inventory; execute constructor and merge the recreated list of items and other data into it
+*  again Inventory._parent is missing
+*  call fromJson for each element of Character
+*  call from Json for Character; execute constructor and merge the recreated objects into it
+*  now the object hierarchy is recreated except the parent-functions
+
+My idea was to adapt fromJson to reestablish _parent:  
+`static fromJSON(value) { `  
+`var _x = window.storage.Generic_fromJSON(Inventory, value.data);`  
+`for(var i=0; i<_x.list.length;i++) {`  
+`_x.list[i].item._parent = (function(me){ return function(){return me;}}(this));`  
+`}`  
+`return(_x);`  
+`};`  
+But this DOESNT work: _x is not the final inventory-object here because Character will call Inventory-constructor again and will merge the data into the new object !  
+Instead I have to fix all subcomponents after rebuild of Character:  
+`static fromJSON(value) { `  
+        `var _x = window.storage.Generic_fromJSON(Character, value.data);`  
+        `_x.Effects._relinkItems();  //_relinkItems assigns _parent of the collection-items`  
+        `_x.Stats._relinkItems();`  
+        `_x.Inv._relinkItems();`  
+        `return(_x);`  
+    `}; `  

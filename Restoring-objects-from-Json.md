@@ -102,3 +102,4 @@ Instead I have to fix all subcomponents after rebuild of Character:
         `_x.Inv._relinkItems();`  
         `return(_x);`  
     `}; `  
+If character is a component of another supercomponent, we would have again to pull this relinking into the supercomponent :( 

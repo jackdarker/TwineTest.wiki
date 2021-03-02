@@ -46,8 +46,8 @@ Then disable the normal content of the passage and display the event-content. Re
 The drawback is that we would have to add this logic in all passages where the event should be able to intercept. And for every possible deffered event...
 
 `:: wakeup`  
-`<% if(window.gm.hasInterceptEvent()){ %>`  
-`<%= window.gm.showInterceptEvent() %>`  
+`<% if(window.gm.hasDeferredEvent()){ %>`  
+`<%= window.gm.showDeferredEvent() %>`  
 `<%} else {%>`  
 `You woke up in the morning.`  
 `[[take breakfast]]`  

@@ -8,6 +8,12 @@ Hair grow
 *  after the player is done with the message, he continues the game as usual
 *  this is just a quality-of-life event; nothing would go wrong if the player misses the message. But it would be disturbing to get "your hair has grown"-messages in the middle of a fight  
 
+E-Mail
+*  the player sends an email via his mobile, the response will take a while
+*  after some time the event triggers, telling the player that he has received mail
+*  he might choose to [ignore] it right now or start to [read]
+*  
+
 Nemesis is following you
 *  one of those guys you have been beating up in the dungeons is following you now, waiting for his chance of payback
 *  the player will get reminders that someone is following him and at some point a fight is inevitable.
@@ -17,10 +23,34 @@ Nemesis is following you
 We have to be careful about this:
 *  there could be multiple events pending at the same time, some of them might be less important then others. 
 *  if we only display the most important one, there might be events that are so unimportant that they are never shown
-*  we need to tag passages somehow to make the event aware if its ok to run or not. 
-*  we should not intercept an ongoing event; f.e. the "hair grow"-messages should not pop up in a middle of a discussion with an NPC
+*  events might consist of multiple passages and also the sidepanel should be usable
+*  we need to tag passages somehow to make the event aware if its ok to run now or not. 
+*  we should not intercept an ongoing "normal" event or already running deferred event; f.e. the "hair grow"-messages should not pop up in a middle of a discussion with an NPC
 
 F.e. the flow of passages for hair-grow could look like that:  
 [drink hair tonic]->[tonic doesnt work?]->[go to...] ...several days later...->[go to sleep] -> [wakeup] *! -> [take breakfast]  
 At the point *! we need to run the deferred event. Instead of showing [take breakfast], only [Next] is displayed and if the player clicks it, the events passage is shown. After clicking [Next] again, he returns to [wakeup].
-  
+ 
+The most simple approach would be to setup a logic in each passage to check if a deferred event is waiting (a variable is set).  
+Then disable the normal content of the passage and display the event-content. Reset the variable and call the passage again to show the normal content.
+`:: wakeup`  
+`<%if(s.hairgrow===10){%>`  
+`You noticed that since last week, your hair has grown much longer.`  
+`s.hairgrow=0;`  
+`[[Next|wakeup]]`  
+`<%} else {%>`  
+`You woke up in the morning.`  
+`[[take breakfast]]`  
+`<%}%>`  
+
+The drawback is that we would have to add this logic in all passages where the event should be able to intercept. And for every possible deffered event...
+
+`:: wakeup`  
+`<% if(window.gm.hasInterceptEvent()){ %>`  
+`<%= window.gm.showInterceptEvent() %>`  
+`<%} else {%>`  
+`You woke up in the morning.`  
+`[[take breakfast]]`  
+`<%}%>`
+
+

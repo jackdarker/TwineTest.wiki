@@ -1,4 +1,4 @@
-[Here](lonk) I described how to show some descriptive text when clicking on a link.
+[Here](https://github.com/jackdarker/TwineTest/wiki/Working-with-links,-buttons,-...) I described how to show some descriptive text when clicking on a link.
 
 But sometime you dont have enough space to insert this text directly in the window.  
 Here is a solution to show a popup window.

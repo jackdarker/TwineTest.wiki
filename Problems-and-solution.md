@@ -32,3 +32,4 @@ Common game-components
 * an outfit and equipment management
 * a Stats/Attributes- and Effects/States-System
 * (very basic) turnbased combat with text output 
+* [deffered events/passages that are not immediatly shown ](https://github.com/jackdarker/TwineTest/wiki/deferred-events)

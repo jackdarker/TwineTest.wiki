@@ -1,12 +1,13 @@
 I will try to write some guides and link them here. I will do my best to write them in a way so that also people with little programming background find them useful.
 
-Some links with information to javascript/html/css:
+Check out the sidebar for the different pages.
 
+Some links with information to javascript/html/css:  
 https://developer.mozilla.org/en-US/docs/Web/Reference  
 https://wiki.selfhtml.org/  (german)   
 https://api.jquery.com/  
 
-Some links with information to twine/tweego/snowman
+Some links with information to twine/tweego/snowman  
 http://twinery.org/cookbook/  
 https://videlais.github.io/snowman/2  
 http://underscorejs.org/  

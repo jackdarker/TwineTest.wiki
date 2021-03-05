@@ -32,7 +32,7 @@ F.e. the flow of passages for hair-grow could look like that:
 At the point *! we need to run the deferred event. Instead of showing [take breakfast], only [Next] is displayed and if the player clicks it, the events passage is shown. After clicking [Next] again, he returns to [wakeup].
  
 The most simple approach would be to setup a logic in each passage to check if a deferred event is waiting (a variable is set).  
-Then disable the normal content of the passage and display the event-content. Reset the variable and call the passage again to show the normal content.
+Then disable the normal content of the passage and display the event-content. Reset the variable and call the passage again to show the normal content.  
 `:: wakeup`  
 `<%if(s.hairgrow===10){%>`  
 `You noticed that since last week, your hair has grown much longer.`  
@@ -45,6 +45,8 @@ Then disable the normal content of the passage and display the event-content. Re
 
 The drawback is that we would have to add this logic in all passages where the event should be able to intercept. And for every possible deffered event...
 
+We could add the following code in the passages that can handle certain events and add some functions like pushDeferredEvent on a stack.  
+The hasDeferreEvent can check the current passage-name and also other conditions assigned to the event.  
 `:: wakeup`  
 `<% if(window.gm.hasDeferredEvent()){ %>`  
 `<%= window.gm.showDeferredEvent() %>`  

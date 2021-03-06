@@ -1,3 +1,5 @@
+[Home] (https://github.com/jackdarker/TwineTest/wiki)
+
 [What is twine and interactive fiction](https://github.com/jackdarker/TwineTest/wiki/What-is-twine-and-interactive-fiction)  
 [Exampl. SuperSimpleStory](https://github.com/jackdarker/TwineTest/wiki/Exampl.--SuperSimpleStory)  
 [What are storyformats](https://github.com/jackdarker/TwineTest/wiki/What-are-storyformats%3F)    
@@ -12,3 +14,4 @@
 [Common issues with template methods and scripting](https://github.com/jackdarker/TwineTest/wiki/Common-issues-with-snowman-templates-and-scripting)  
 
 [problems & solutions](https://github.com/jackdarker/TwineTest/wiki/Problems-and-solution)  
+See here for some implementation details of this framework !  

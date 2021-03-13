@@ -6,7 +6,7 @@ Working with HTML/CSS
 * static styling with CSS
 * creating a sidebar for the mainscreen
 * Working with Javascript
-* Debugging your story
+* [Debugging your story] (https://github.com/jackdarker/TwineTest/wiki/Debugging-your-story)
 
 Adding Media:
 * using images and other media

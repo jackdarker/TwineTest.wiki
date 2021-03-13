@@ -1,4 +1,4 @@
-[Home] (https://github.com/jackdarker/TwineTest/wiki)
+[Home](https://github.com/jackdarker/TwineTest/wiki)
 
 [What is twine and interactive fiction](https://github.com/jackdarker/TwineTest/wiki/What-is-twine-and-interactive-fiction)  
 [Exampl. SuperSimpleStory](https://github.com/jackdarker/TwineTest/wiki/Exampl.--SuperSimpleStory)  
@@ -13,5 +13,5 @@
 [debugging your story](https://github.com/jackdarker/TwineTest/wiki/Debugging-your-story)  
 [Common issues with template methods and scripting](https://github.com/jackdarker/TwineTest/wiki/Common-issues-with-snowman-templates-and-scripting)  
 
+See here for some implementation details of this framework:  
 [problems & solutions](https://github.com/jackdarker/TwineTest/wiki/Problems-and-solution)  
-See here for some implementation details of this framework !  

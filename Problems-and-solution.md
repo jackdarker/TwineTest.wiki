@@ -28,6 +28,7 @@ Game-Save/-Load
 
 Common game-components
 * where to store game-state and game-functions
+* [creating a daily schedule](https://github.com/jackdarker/TwineTest/wiki/Creating-a-daily-schedule)
 * creating inventory and items management
 * an outfit and equipment management
 * a Stats/Attributes- and Effects/States-System

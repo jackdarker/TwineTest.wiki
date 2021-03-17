@@ -25,9 +25,9 @@ Game-Save/-Load
 * [using local filestorage for Game-save](https://github.com/jackdarker/TwineTest/wiki/using-local-filestorage-for-Game-save)
 * [creating a modal save dialog similar to sugarcubes Save/Load-screen](https://github.com/jackdarker/TwineTest/wiki/creating-a-modal-save-dialog)
 * [restoring game-objects from json](https://github.com/jackdarker/TwineTest/wiki/Restoring-objects-from-Json) 
-
 Common game-components
 * where to store game-state and game-functions
+* [Achievements and NewGame+](https://github.com/jackdarker/TwineTest/wiki/Achievments-and-New-Game-)
 * [creating a daily schedule](https://github.com/jackdarker/TwineTest/wiki/Creating-a-daily-schedule)
 * creating inventory and items management
 * an outfit and equipment management

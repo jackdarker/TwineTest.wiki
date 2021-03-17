@@ -1,0 +1,51 @@
+Achievements are medals hte player can earn by finishing certain tasks. The difference to normal milestones is that there is no (visible) quest related.
+And that they (at times) carry over if a new game is started.
+
+New Game+ means the player can (at the end of the story) hit a button to start a new game but carry over some progress, f.e. skill or money.
+
+Basically they can be implemented as flags added to window.story.state. But we need to add some functionality concerning save&load.
+
+# Achievments 
+There are those issues: 
+* there is no dedicated global storage that can be used from all game-saves
+* the browser storage might get cleaned up and then all achievements are gone
+* saving/loading invisibly to players disk is not allowed for security reasons
+
+Actually I will use the browser storage since the third option is not possible and I dont know of any other.
+The story-save-system I use already use multiple storage-slots: per slot there is a story-storage and a info-storage.
+For the achievements we can use a separate single achievement-storage that is filled and loaded together with the story-save.
+Instead of placing the flags in window.story.state I will put them into window.gm.achievements. Because this object will not be saved by the story-save functions.
+In the InitGame-function we initialise the Achievements:  
+`if (!window.gm.achievements||forceReset) {`  
+`window.gm.achievements= {`  
+`goblinKillergoldMedal: false  //add your flags here`  
+`}}`  
+
+Then we can add this to story-save function:  
+`var ahash = LZString.compressToBase64(JSON.stringify({achievements : window.gm.achievements}));`  
+`window.localStorage.setItem('achievements',ahash);`  
+
+And this to story-load function:  
+`ahash=window.localStorage.getItem('achievements');`  
+`var achievements = JSON.parse(LZString.decompressFromBase64(ahash)).achievements;`  
+`//it might be necessary to adapt the achievements here if a newer game-version is started !`  
+`window.gm.achievements = achievements;`  
+
+ # New game+
+If the NG+-button is pressed, call a startNewGamePlus-function and export the data for NG+ into a NG-object.  
+`NGP = {`  
+`//be mindful if adding complex objects to NGP, they might not work as expected ! simple types are ok`
+`money= window.story.state.player.money`  
+`}`  
+
+Then call InitGame to initialize the new game.
+window.gm.initGame(forceReset=true,NGP=NGP);
+
+Then if NGP was supplied to initGame, the data will be used to manipulate the new game state.
+`window.gm.initGame= function(forceReset,NGP=null) {`  
+`if (!window.story.state.player||forceReset) {  `  
+      `window.story.state.player={ money: 50 };`  
+`}`  
+`if(NGP) { window.story.state.player.money = NGP.money;`  
+delete NGP; } // delete the object
+`};` 

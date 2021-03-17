@@ -1,6 +1,7 @@
 I will try to write some guides and link them here. I will do my best to write them in a way so that also people with little programming background find them useful.
 
-Check out the sidebar for the different pages.
+Check out the sidebar for the different pages.  
+Also check [Problems and solution](https://github.com/jackdarker/TwineTest/wiki/Problems-and-solution) for game-components covered by this framework.
 
 Some links with information to javascript/html/css:  
 https://developer.mozilla.org/en-US/docs/Web/Reference  

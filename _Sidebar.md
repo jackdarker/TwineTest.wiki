@@ -6,6 +6,7 @@
 [Why snowman](https://github.com/jackdarker/TwineTest/wiki/Why-snowman)    
 
 [Setup tweego and snowman](https://github.com/jackdarker/TwineTest/wiki/Setup-tweego-and-snowman)    
+[Switching between Tweego and Twine](https://github.com/jackdarker/TwineTest/wiki/switching-between-Twine-and-Tweego)
 
 [Snowman template methods](https://github.com/jackdarker/TwineTest/wiki/Snowman-template-methods)  
 [Snowman markup](https://github.com/jackdarker/TwineTest/wiki/Snowman-mark-up)  

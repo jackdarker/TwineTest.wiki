@@ -6,7 +6,7 @@ Twine comes already with a minimal predefined style but you can easily create yo
 *  add a style-section to your passage
 *  modify the style/class directly in DOM
 
-Write your css just like in a css-file, f.e. to modify the links 
+Write your css just like in a css-file, f.e. to modify the links  
 `a {`  
     `line-height: 150%;`  
     `background-color: transparent;`  
@@ -19,3 +19,8 @@ Write your css just like in a css-file, f.e. to modify the links
     `color: #008929;`  
     `text-decoration-color: #008929;`  
 `}`
+
+Tips:  
+* if you want to have your html fill out the complete browser screen, add to your top element  
+`  height: 100vh;`     not `height: 100%`  !   
+`  width: 100vW` works too but maybe its better to use `max-width:60em` because reading long lines gets difficult.  

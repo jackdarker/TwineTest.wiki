@@ -3,7 +3,7 @@ This should be a growing list on how to solve certain story-coding-problems in T
 Most of those things are implemented in my test-game.
 
 Working with HTML/CSS
-* static styling with CSS
+* [static styling with CSS](https://github.com/jackdarker/TwineTest/wiki/static-styling-with-CSS)
 * creating a sidebar for the mainscreen
 * Working with Javascript
 * [Debugging your story](https://github.com/jackdarker/TwineTest/wiki/Debugging-your-story)

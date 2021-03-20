@@ -1,3 +1,4 @@
+</hr>
 Storyformats are used to extend the features your story can have.
 
 F.e. they an add the possibility to save the players game so that he can continue later at the same spot.

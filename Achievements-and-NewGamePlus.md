@@ -12,24 +12,43 @@ There are those issues:
 * saving/loading invisibly to players disk is not allowed for security reasons
 
 Actually I will use the browser storage since the third option is not possible and I dont know of any other.
-The story-save-system I use already use multiple storage-slots: per slot there is a story-storage and a info-storage.
-For the achievements we can use a separate single achievement-storage that is filled and loaded together with the story-save.
+The story-save-system I created already use multiple storage-slots: per slot there is a story-storage and a info-storage.
+For the achievements we can use a separate single achievement-storage that is filled and loaded together with the story-save/load.  
+Additionally we will need to try and load the achievements on initGame.
 Instead of placing the flags in window.story.state I will put them into window.gm.achievements. Because this object will not be saved by the story-save functions.
 In the InitGame-function we initialise the Achievements:  
 `if (!window.gm.achievements||forceReset) {`  
 `window.gm.achievements= {`  
 `goblinKillergoldMedal: false  //add your flags here`  
+ `window.storage.loadAchivementsFromBrowser();`  
 `}}`  
 
 Then we can add this to story-save function:  
 `var ahash = LZString.compressToBase64(JSON.stringify({achievements : window.gm.achievements}));`  
 `window.localStorage.setItem('achievements',ahash);`  
 
-And this to story-load function:  
-`ahash=window.localStorage.getItem('achievements');`  
-`var achievements = JSON.parse(LZString.decompressFromBase64(ahash)).achievements;`  
-`//it might be necessary to adapt the achievements here if a newer game-version is started !`  
-`window.gm.achievements = achievements;`  
+Create a separate function for loading:  
+`loadAchivementsFromBrowser:function() {`  
+    `if(window.storage.ok()) {`  
+      `var ahash=window.localStorage.getItem('achievements');`  
+      `if(ahash!==null) window.storage.rebuildAchievements(ahash,true);`  
+    `}}`  
+
+And also call that one from loadBrowser !  
+
+rebuildAchievements needs to make sure that actual present achievements and loaded achievements are merged together !
+`rebuildAchievements: function(ahash,compressed) {`  
+    `if(!compressed) ahash=LZString.compressToBase64(ahash);`  
+    `var achievements = JSON.parse(LZString.decompressFromBase64(ahash)).achievements;`  
+    `//it might be necessary to adapt the achievements here if a newer game-version is started !`  
+    `var _keys = Object.keys(window.gm.achievements);`  
+    `for(var i=0;i<_keys.length;i++) {`  
+      `if(achievements.hasOwnProperty(_keys[i])) { `  
+        `var _old = achievements[_keys[i]];`  
+        `var _now = window.gm.achievements[_keys[i]];`  
+        `if(_old>_now) window.gm.achievements[_keys[i]]=_old;  //merge loaded achievements into present`  
+    `}}`  
+  `}`
 
  # New game+
 If the NG+-button is pressed, call a startNewGamePlus-function and export the data for NG+ into a NG-object.  

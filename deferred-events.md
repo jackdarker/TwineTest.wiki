@@ -1,6 +1,12 @@
 The twine interactivity is based on action - reaction. The player clicks on a link and a passage is shown.  
 You might also add randomness to those passages through executed scripts that change whats printed to the screen.  
-But what I too want to do are intercepting events that can occur "somewhere" and "sometimes". Here are some example what I mean:  
+
+At times, you dont want to cause an immediate reaction on the players action. The player does something but only several passages later he has to face the consequences.  
+This can be done by setting a js-variable when clicking a link in passage A and later, in passage C, we can check the variable and adjust the output accordingly.  
+But what if I cant be sure that he will ever get to passage C or he gets there but at a point far to late in timeline. I would have to spam variable-checking not just in passage C but several other passages as well.
+
+So the thought crossed my mind to be able of intercepting events that can occur "somewhere" and "sometimes".  
+Here are some example what I mean:  
 
 Hair grow
 *  you have drunk a hair tonic that improves your hair grow rate. The hair will grow slowly, not in a burst.

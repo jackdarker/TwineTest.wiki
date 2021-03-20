@@ -51,20 +51,20 @@ rebuildAchievements needs to make sure that actual present achievements and load
   `}`
 
  # New game+
-If the NG+-button is pressed, call a startNewGamePlus-function and export the data for NG+ into a NG-object.  
-`NGP = {`  
-`//be mindful if adding complex objects to NGP, they might not work as expected ! simple types are ok`
-`money= window.story.state.player.money`  
-`}`  
+If the NG+-button is pressed, call a startNewGamePlus-function and export the data for NG+ into a NG-object. Then call InitGame to initialize the new game.  
+`window.gm.newGamePlus = function() {`  
+  `var NGP = { //be mindful if adding complex objects to NGP, they might not work as expected ! simple types are ok `  
+    `crowBarLeft: window.story.state.vars.crowBarLeft`  
+    `}`  
+  `window.gm.initGame(true,NGP);`  
+  `window.story.show('Home');`  
+`}; `  
 
-Then call InitGame to initialize the new game.
-window.gm.initGame(forceReset=true,NGP=NGP);
-
-Then if NGP was supplied to initGame, the data will be used to manipulate the new game state.
+If NGP was supplied to initGame, the data will be used to manipulate the new game state:  
 `window.gm.initGame= function(forceReset,NGP=null) {`  
 `if (!window.story.state.player||forceReset) {  `  
       `window.story.state.player={ money: 50 };`  
 `}`  
-`if(NGP) { window.story.state.player.money = NGP.money;`  
-delete NGP; } // delete the object
+`if(NGP) { window.story.state.vars.crowBarLeft = NGP.crowBarLeft; }`  
+`NGP=null; //release memory`  
 `};` 

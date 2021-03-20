@@ -2,7 +2,7 @@
 
 [What is twine and interactive fiction](https://github.com/jackdarker/TwineTest/wiki/What-is-twine-and-interactive-fiction)  
 [Exampl. SuperSimpleStory](https://github.com/jackdarker/TwineTest/wiki/Exampl.--SuperSimpleStory)  
-[What are storyformats](https://github.com/jackdarker/TwineTest/wiki/What-are-storyformats%3F)    
+[What are storyformats](https://github.com/jackdarker/TwineTest/wiki/What-are-storyformats)    
 [Why snowman](https://github.com/jackdarker/TwineTest/wiki/Why-snowman)    
 
 [Setup tweego and snowman](https://github.com/jackdarker/TwineTest/wiki/Setup-tweego-and-snowman)    

@@ -24,6 +24,7 @@ Game-Save/-Load
 * [using browser-storage for Game-save](https://github.com/jackdarker/TwineTest/wiki/using-browser-storage-for-Game-save)
 * [using local filestorage for Game-save](https://github.com/jackdarker/TwineTest/wiki/using-local-filestorage-for-Game-save)
 * [creating a modal save dialog similar to sugarcubes Save/Load-screen](https://github.com/jackdarker/TwineTest/wiki/creating-a-modal-save-dialog)
+* [add autosave feature](https://github.com/jackdarker/TwineTest/wiki/adding-autosave)
 * [restoring game-objects from json](https://github.com/jackdarker/TwineTest/wiki/Restoring-objects-from-Json) 
 
 Common game-components

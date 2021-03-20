@@ -1,4 +1,4 @@
-Achievements are medals hte player can earn by finishing certain tasks. The difference to normal milestones is that there is no (visible) quest related.
+Achievements are unlockables the player can earn by finishing certain tasks. The difference to normal milestones is that there is no (visible) quest related.
 And that they (at times) carry over if a new game is started.
 
 New Game+ means the player can (at the end of the story) hit a button to start a new game but carry over some progress, f.e. skill or money.

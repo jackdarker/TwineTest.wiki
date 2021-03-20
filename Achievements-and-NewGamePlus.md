@@ -51,7 +51,7 @@ rebuildAchievements needs to make sure that actual present achievements and load
   `}`
 
  # New game+
-If the NG+-button is pressed, call a startNewGamePlus-function and export the data for NG+ into a NG-object. Then call InitGame to initialize the new game.  
+If the NG+-button is pressed, call a startNewGamePlus-function and export the data for NG+ into a NG-object. Then call InitGame to initialize the new game:    
 `window.gm.newGamePlus = function() {`  
   `var NGP = { //be mindful if adding complex objects to NGP, they might not work as expected ! simple types are ok `  
     `crowBarLeft: window.story.state.vars.crowBarLeft`  
@@ -68,3 +68,5 @@ If NGP was supplied to initGame, the data will be used to manipulate the new gam
 `if(NGP) { window.story.state.vars.crowBarLeft = NGP.crowBarLeft; }`  
 `NGP=null; //release memory`  
 `};` 
+
+Make sure you double-check what happens if a variable is initialized to a different value at game start. F.e. the code above will make the crowbar lying around in one passage vanish but that doesnt mean its also moved to players inentory.

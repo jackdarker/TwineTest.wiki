@@ -29,7 +29,7 @@ Game-Save/-Load
 
 Common game-components
 * where to store game-state and game-functions
-* [Achievements and NewGame+](https://github.com/jackdarker/TwineTest/wiki/Achievments-and-New-Game-)
+* [Achievements and NewGame+](https://github.com/jackdarker/TwineTest/wiki/Achievements-and-NewGamePlus)
 * [creating a daily schedule](https://github.com/jackdarker/TwineTest/wiki/Creating-a-daily-schedule)
 * creating inventory and items management
 * an outfit and equipment management

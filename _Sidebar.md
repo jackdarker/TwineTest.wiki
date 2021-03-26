@@ -14,5 +14,7 @@
 [debugging your story](https://github.com/jackdarker/TwineTest/wiki/Debugging-your-story)  
 [Common issues with template methods and scripting](https://github.com/jackdarker/TwineTest/wiki/Common-issues-with-snowman-templates-and-scripting)  
 
+[General concepts for IF](https://github.com/jackdarker/TwineTest/wiki/General-concepts-for-IF)
+
 See here for some implementation details of this framework:  
 [problems & solutions](https://github.com/jackdarker/TwineTest/wiki/Problems-and-solution)  

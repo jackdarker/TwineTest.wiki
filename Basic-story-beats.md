@@ -44,3 +44,9 @@ So those are the Basic Story Beats. As you can see, this is not a step-by-step b
 
 ### Final Image
 … is the opposite of the Opening Image, proving a change has occurred. After all, what’s the point of the story if it doesn’t change the protagonist’s life?
+
+When you have scribbled down something that might be a scene, ask yourself the following questions to see if its really one:
+* Does the character want something;  If there is nothing you want, there is no motivation
+* Is there something that prevents them to fullfill their desire; if there is no obstacle, you have no conflict to solve
+* does the conflict move the story forward; if there is no change caused by the story, you have no progress (but maybe the scene is used as filler)
+* is there a emotional change to the character; if the character doesnt care, why should the player

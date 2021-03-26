@@ -1,3 +1,4 @@
+## Basic Story Beats
 So those are the Basic Story Beats. As you can see, this is not a step-by-step beat sheet of all your novel’s plot points, nor is it a scene-by-scene outline. Those are the next steps. These beats are just the main elements of a story.
 
 ### Opening Image
@@ -19,7 +20,9 @@ So those are the Basic Story Beats. As you can see, this is not a step-by-step b
 … Act Two, that is. This is where the protagonist makes the choice to leave her familiar world behind and go on the journey to achieve a goal. The key to this beat is that the protagonist must choose this course of action, not be forced or tricked into it.
 
 ### B Story
-… character is introduced. Often this is the love interest, but can also be a sidekick or a mentor. Basically, the protagonist needs an ally. This ally guides the protagonist through to the end and is often instrumental in helping the protagonist learn the Theme, i.e. what she needs to do to survive and win the story.
+… character is introduced. Often this is the love interest, but can also be a sidekick or a mentor. Basically, the protagonist needs an ally. This ally guides the protagonist through to the end and is often instrumental in helping the protagonist learn the Theme, i.e. what she needs to do to survive and win the story. This content is more then a filler, if you remove it your story must break.
+A story is about what the player WANTS
+B story is about what the player NEEDS
 
 ### Fun & Games
 … is the promise of the premise. If your novel was a movie, the F&G section would be featured in the trailer. For instance, in a romantic comedy, this is where the two love interests clash.
@@ -45,6 +48,20 @@ So those are the Basic Story Beats. As you can see, this is not a step-by-step b
 ### Final Image
 … is the opposite of the Opening Image, proving a change has occurred. After all, what’s the point of the story if it doesn’t change the protagonist’s life?
 
+## 4 Act System
+You might separate your story into 4 acts and create a table with them as rows.
+* I:   it ends with Break into2
+* II:  the end is the midpoint
+* III: the end is break into3
+* IV:  up to Final moment
+Attach your scenes-ideas to the acts in columns. There should be around 10 scenes per rows.
+* do side by side scenes connect to each other; if not you might need to fill in another one
+* is the scenes distribution balanced; take care to not put to much in ActI
+* take care that Act3 is not to short
+* how is your sidekick embedded in the story
+* the end of each section are important pivot points; think of cliffhangers
+
+## Is it a scene?
 When you have scribbled down something that might be a scene, ask yourself the following questions to see if its really one:
 * Does the character want something;  If there is nothing you want, there is no motivation
 * Is there something that prevents them to fullfill their desire; if there is no obstacle, you have no conflict to solve

@@ -13,4 +13,7 @@ http://twinery.org/cookbook/
 https://videlais.github.io/snowman/2  
 http://underscorejs.org/  
 
+Some links concerning writing IF
+http://writeonsisters.com/writing-craft/outlining-method-2-active-beats-aka-show-dont-tell/
+
 PS.: You will find that there are large amounts of grammar and spelling errors on those pages. Thats because english is not my native language.

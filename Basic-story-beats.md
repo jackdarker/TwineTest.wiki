@@ -1,5 +1,5 @@
 ## Basic Story Beats
-So those are the Basic Story Beats. As you can see, this is not a step-by-step beat sheet of all your novel’s plot points, nor is it a scene-by-scene outline. Those are the next steps. These beats are just the main elements of a story.
+So those are the Basic Story Beats that are the main elements of a story.
 
 ### Opening Image
 … shows where the protagonist is at the beginning of the story. This is important to set up because the protagonist must change by the end of the story.

@@ -1,3 +1,4 @@
+This is about Twine and Interactive Fiction
 I will try to write some guides and link them here. I will do my best to write them in a way so that also people with little programming background find them useful.
 
 Check out the sidebar for the different pages.  

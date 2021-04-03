@@ -4,7 +4,7 @@ Most of those things are implemented in my test-game.
 
 Working with HTML/CSS
 * [static styling with CSS](https://github.com/jackdarker/TwineTest/wiki/static-styling-with-CSS)
-* creating a sidebar for the mainscreen
+* [create game screen](https://github.com/jackdarker/TwineTest/wiki/creating-the-game-screen-layout)
 * Working with Javascript
 * [Debugging your story](https://github.com/jackdarker/TwineTest/wiki/Debugging-your-story)
 

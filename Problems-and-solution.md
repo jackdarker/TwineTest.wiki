@@ -12,13 +12,12 @@ Adding features by javascript:
 * using images and other media
 * stacking multiple images to create a grafical scenery without coding
 * using canvas for drawing dynamic images
-* Links/Buttons and other interactives
+* [Links,Buttons and other interactives](https://github.com/jackdarker/TwineTest/wiki/Working-with-links,-buttons,-...)
 * using plain links in replacement of passage-links
 * [expand a hidden info-text/image when clicking a link](https://github.com/jackdarker/TwineTest/wiki/Working-with-links,-buttons,-...)
 * [show popup on hover or click](https://github.com/jackdarker/TwineTest/wiki/show-info-on-hover)
 * show toast on variable change
 * [Using CSS animations](https://github.com/jackdarker/TwineTest/wiki/Using-CSS-animation)
-* executing an action before passage change
 * [implementing a Back-mechanic for stacked sub-passages](https://github.com/jackdarker/TwineTest/wiki/implementing-a-Back-mechanic-for-stacked-sub-passages) 
 
 Game-Save/-Load

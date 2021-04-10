@@ -19,6 +19,7 @@ Adding features by javascript:
 * [show popup on hover or click](https://github.com/jackdarker/TwineTest/wiki/show-info-on-hover)
 * show toast on variable change
 * [Using CSS animations](https://github.com/jackdarker/TwineTest/wiki/Using-CSS-animation)
+* [call passage with parameters](https://github.com/jackdarker/TwineTest/wiki/how-to-call-a-passage-with-parameters)  
 * [implementing a Back-mechanic for stacked sub-passages](https://github.com/jackdarker/TwineTest/wiki/implementing-a-Back-mechanic-for-stacked-sub-passages) 
 
 Game-Save/-Load

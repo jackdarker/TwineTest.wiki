@@ -53,12 +53,20 @@ The drawback is that we would have to add this logic in all passages where the e
 
 We could add the following code in the passages that can handle certain events and add some functions like pushDeferredEvent on a stack.  
 The hasDeferreEvent can check the current passage-name and also other conditions assigned to the event.  
-`:: wakeup`  
-`<% if(window.gm.hasDeferredEvent()){ %>`  
-`<%= window.gm.showDeferredEvent() %>`  
-`<%} else {%>`  
+`:: wakeup`   
+`<%window.gm.player.location="Bedroom"%>`  
 `You woke up in the morning.`  
-`[[take breakfast]]`  
+`<% if(window.gm.hasDeferredEvent()){ %>`  
+`<%= window.gm.showDeferredEvent() %> //this should print a link to the event passage`  
+`<%} else {%>`  
+`[[get out of bed|Bedroom]]`  
 `<%}%>`
 
-
+The showDefferedEvent should generate a link to a passage that will move back to the normal flow:  
+`:: HairGrow`  
+`You notice that the length of your hair is larger than normal.`  
+`<% if(window.gm.hasDeferredEvent()){ %> //check if there are more pending events`  
+`<%= window.gm.showDeferredEvent() %>`  
+`<%} else { //or just continue with the next passage %>`  
+`[[Next|<%=window.gm.player.location%>]]</br>`  
+`<%}%>`

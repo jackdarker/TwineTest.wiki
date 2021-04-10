@@ -25,5 +25,5 @@ If the milestone fails, punish the player in a non-lethal way:
 *  degrade his study progress
 *  lock out a connected activitiy
 *  degrade his relationship to his collegues up to a limit
-*  have him repeat the job multiple times until (skill)progress is picked up again
+*  have him repeat the job multiple times until (skill)progress is picked up again  
 Give the player the opportunity to set the mission on hold to avoid punishment. Otherwise he would feel stuck on those missions.

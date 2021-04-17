@@ -1,5 +1,9 @@
 ### How to trick the player to do things he wouldnt do
 Players will most often try to choose the benefical route. Sometimes you want to force them into the bad route aka doing things they would normally not do.  
+Why not just force the into the bad route?  
+* it isnt "interactive"
+* the player shouldn have the feeling to be pushed into that route; instead a choice makes him self-responsible - if its anybody fault, then he-self
+
 What are the options: 
 * hide that its a bad route  
   * "take the money on the desk" instead "steal the money"
@@ -18,6 +22,9 @@ What are the options:
 
 * add consequences if the player fails the task and make the task fail
   * "You need to act quickly to save your friend from the slavers. You are pretty sure you can outwit them. They will have no chance to lay you into chains as well."
+
+*  give him only bad choices
+  * "For the fight in the arena you can choose between this sharp but cursed sword or this wodden staff"
 
 * only give him one route   
   * only use this if no other option fits 

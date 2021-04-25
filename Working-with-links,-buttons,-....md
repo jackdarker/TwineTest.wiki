@@ -60,6 +60,18 @@ this will assign the selected-style and toggle hidden-attribute
     `}`  
 `};`  
 
+## radio-button (static) 
+`<fieldset> <legend>creditcard</legend>`  
+    `<input type="radio" id="mc" name="Zahlmethode" value="Mastercard">`  
+    `<label for="mc"> Mastercard</label> `  
+    `<input type="radio" id="vi" name="Zahlmethode" value="Visa">`  
+    `<label for="vi"> Visa</label>`  
+`</fieldset>`  
+
+* the labels have a for-attribut that bind them to the inputs with this id; so the user doesnt need to hit the small radio-button, he can also click the label 
+* optionally you can embed the input-nodes into `<fieldset></fieldset>` to surround them with a frame-box
+* optionally you can use legend-node to set a group-label
+
 ## dropdown-box (static)
 See HTML-code below how to create a dropdown-box by using a select-element with a number if options. See how the options textlabel or id-value is read in the onchange-Handler. You can also preselct an option with selected (this will not trigger the onchange-event):  
 `<label>static dropdown:`  

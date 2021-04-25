@@ -14,7 +14,10 @@ http://twinery.org/cookbook/
 https://videlais.github.io/snowman/2  
 http://underscorejs.org/  
 
-Some links concerning writing IF
+Some links concerning writing IF  
 http://writeonsisters.com/writing-craft/outlining-method-2-active-beats-aka-show-dont-tell/
+
+IF Story archives  
+https://www.ifarchive.org/indexes/if-archiveXgamesXtwine.html
 
 PS.: You will find that there are large amounts of grammar and spelling errors on those pages. Thats because english is not my native language.

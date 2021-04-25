@@ -78,3 +78,12 @@ See HTML-code below how to create a dropdown-box by using a select-element with 
 `</script>`  
 
 ## dropdown-box (dynamic)
+Instead of using hardcoded html-nodes for possible option-values and the pre-selected value, we can use a function to fetch thode values and add them via DOM-operations.
+* on DOMContentLoaded-Event  (just by caling a function in the script-node of the page) connect the dropbox with a datasource-function via SelectionController-Instance
+* the datasource-function has to return a list of possible values for the dropbox and has to be implemented specifically
+* the SelectionController will take care to fetch the data from the datasource and rebuild the option-elements
+
+## linked dropdown
+The previous example can be extended if you have multiple dropdown boxes that relate to each other, f.e. a selector for characters and another for jobs to assign to them, where each character only can be assigned certain jobs.    
+* the child-dropdown (jobs) have to know if the parent-dropdown (characters) has changed; This can be done by let the childs register themself to the changed-event of the parent in the SelectionController
+* the triggered event should cause the Controller to rebuild the list by fetching the datasource again and changing their options.  

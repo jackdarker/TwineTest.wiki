@@ -1,8 +1,3 @@
-## executing an action before passage change
-If you want to run some code before switching to another passage you should use a normal link instead of a passage-link and call the code in onclick before running window.story.show. This can also be handy if you want to randomly select the next passage to go to.  
-Note that sometimes you have to wrap the code into a functiondeclaration,call it and surround this call in additional parenthesis ('(function(){...}()')    ).  
-`<a0 onclick='(function(){window.story.state.Kor.upMouth+=1;window.story.show("downgrade_Done");}())'>Choose this icon</a>`
-
 ## Expanding a text/image when clicking a link
 This function returns a html-text with a link that, when clicked, toggles visibility of a div-section containing descriptive text.  
 This is done by toggling the hidden-attribute of the div.  
@@ -102,13 +97,13 @@ The previous example can be extended if you have multiple dropdown boxes that re
 * the triggered event should cause the Controller to rebuild the list by fetching the datasource again and changing their options.  
 
 ## input color / number
-* opens a color-picker
+* opens a color-picker  
 `<input id="background" type="color" value="#ffffff">` 
  
-* input for numbers
+* input for numbers  
 `<input id="mass" type="number" min="30" max="225" step="0.5" value="75">`  
 
-* slider-input for numbers; the sample also shows how to add a output that states the value
+* slider-input for numbers; the sample also shows how to add a output that states the value  
 `<form  oninput="x.value=/*parseInt*/(groesse.value)">`  
     `<input class="vertikal" name="groesse" id="groesse" type="range" step="0.5" min="0" value="80" max="250" orient="vertical">`  
     `<output name="x" for="groesse">80</output>`  

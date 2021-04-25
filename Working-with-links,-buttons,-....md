@@ -62,12 +62,13 @@ this will assign the selected-style and toggle hidden-attribute
 
 ## radio-button (static) 
 `<fieldset> <legend>creditcard</legend>`  
-    `<input type="radio" id="mc" name="Zahlmethode" value="Mastercard">`  
+    `<input type="radio" id="mc" name="payment" value="Mastercard" disabled>`  
     `<label for="mc"> Mastercard</label> `  
-    `<input type="radio" id="vi" name="Zahlmethode" value="Visa">`  
+    `<input type="radio" id="vi" name="payment" value="Visa" checked>`  
     `<label for="vi"> Visa</label>`  
 `</fieldset>`  
-
+* input-name groups the choice together in a group
+* use disabled/checked to disable/preselect a choice 
 * the labels have a for-attribut that bind them to the inputs with this id; so the user doesnt need to hit the small radio-button, he can also click the label 
 * optionally you can embed the input-nodes into `<fieldset></fieldset>` to surround them with a frame-box
 * optionally you can use legend-node to set a group-label

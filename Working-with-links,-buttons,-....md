@@ -59,3 +59,22 @@ this will assign the selected-style and toggle hidden-attribute
         `else all[i].hidden=true;`  
     `}`  
 `};`  
+
+## dropdown-box (static)
+See HTML-code below how to create a dropdown-box by using a select-element with a number if options. See how the options textlabel or id-value is read in the onchange-Handler. You can also preselct an option with selected (this will not trigger the onchange-event):  
+`<label>static dropdown:`  
+  `<select id="person" onchange='selectperson(this)'>`  
+    `<option value="23">Albers, Alfred</option>`  
+    `<option value="24" selected>Braun, Berta</option>`  
+    `<option value="25">Zeta, Bort</option>`  
+  `</select>`  
+`</label>`  
+`<div id='output'></div>`  
+`<script>`  
+`function selectperson(elmnt) {`  
+  `var menu = document.getElementById(elmnt.id);`  
+  `document.querySelector('div#output').innerHTML = menu.value +""+menu.options[menu.selectedIndex].label+" "+menu.options[menu.selectedIndex].value;'  
+`}`  
+`</script>`  
+
+## dropdown-box (dynamic)

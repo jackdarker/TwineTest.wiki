@@ -100,3 +100,19 @@ Instead of using hardcoded html-nodes for possible option-values and the pre-sel
 The previous example can be extended if you have multiple dropdown boxes that relate to each other, f.e. a selector for characters and another for jobs to assign to them, where each character only can be assigned certain jobs.    
 * the child-dropdown (jobs) have to know if the parent-dropdown (characters) has changed; This can be done by let the childs register themself to the changed-event of the parent in the SelectionController
 * the triggered event should cause the Controller to rebuild the list by fetching the datasource again and changing their options.  
+
+## input color / number
+* opens a color-picker
+`<input id="background" type="color" value="#ffffff">` 
+ 
+* input for numbers
+`<input id="mass" type="number" min="30" max="225" step="0.5" value="75">`  
+
+* slider-input for numbers; the sample also shows how to add a output that states the value
+`<form  oninput="x.value=/*parseInt*/(groesse.value)">`  
+    `<input class="vertikal" name="groesse" id="groesse" type="range" step="0.5" min="0" value="80" max="250" orient="vertical">`  
+    `<output name="x" for="groesse">80</output>`  
+`</form>`  
+
+* onchange-event can be used to get input-notification once after mouse is released
+* oninput-event will fire while the mouse is held down and slider moved !

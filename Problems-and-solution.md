@@ -33,6 +33,7 @@ Common game-components
 * where to store game-state and game-functions
 * [Achievements and NewGame+](https://github.com/jackdarker/TwineTest/wiki/Achievements-and-NewGamePlus)
 * [creating a daily schedule](https://github.com/jackdarker/TwineTest/wiki/Creating-a-daily-schedule)
+* [Quest-System](https://github.com/jackdarker/TwineTest/wiki/Quests-and-Milestones)
 * creating inventory and items management
 * an outfit and equipment management
 * a Stats/Attributes- and Effects/States-System

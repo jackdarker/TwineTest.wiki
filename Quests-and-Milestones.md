@@ -1,11 +1,11 @@
 We might need a way to keep track of our ongoing quests.  
 
 I setup a system like this:
-* I have a colelction of quests
+* I have a collection of quests
 * each quest has an ID (a unique name) and a name
 * each quest has a collection of milestones
 * a milestone has an ID (a number but could also be a name) and a description what the player needs to do
-* the milestone also has a condition-check that needs to be assigned a custom function; this function will be triggered by the questsystem to check if the milestone is fullfilled and what is the next milestone-ID
+* the milestone also has a condition-check that needs to have a custom function assigned; this function will be triggered by the questsystem to check if the milestone is fullfilled and what is the next milestone-ID
 * the condition-check will be evaluated whenever the 'tick'-function is called (whenever a passage is entered) thus requiring no manual checking each quest in each passage
 * additionally there is the possibility to progress the quest state with a 'forceQuestMilestone' because it can be though to write a good conditional check
 * milestone and quest also have a hidden-callback that can be used to hide them from the player

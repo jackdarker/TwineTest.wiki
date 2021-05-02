@@ -26,3 +26,12 @@ and
   * pick the doorlock  
 or
   * climb above the wall unseen
+
+Actually you can write a condition-check that does and/or evaluation like above. But since the milestone-text is statical defind in questDefinition,
+the text cannot be modified (you cannot display that the guard was already defeated).
+You could however split this up into 3 quests (but that is tedious):
+* mainQuest: get into the castle somehow; has condition-check if quest1 or quest2 is finished
+* quest1.MS1: climb above the wall unseen; condition check if you are inside the castle or mainQuest has already continued to next milestone
+* quest2.MS1: defeat the guard;condition check if guard defeated or mainQuest has already continued to next milestone
+* quest2.MS2: pick lock;condition check if you are inside the castle or mainQuest has already continued to next milestone
+  

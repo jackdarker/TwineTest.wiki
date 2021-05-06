@@ -6,6 +6,7 @@ Also check [Problems and solution](https://github.com/jackdarker/TwineTest/wiki/
 
 Some links with information to javascript/html/css:  
 https://developer.mozilla.org/en-US/docs/Web/Reference  
+https://www.w3schools.com/howto
 https://wiki.selfhtml.org/  (german)   
 https://api.jquery.com/  
 

@@ -1,7 +1,8 @@
 You can create a dungeon of connected rooms easily by creating a passage for each room and linking them appropiatly.
 
 But maybe you want also a kind of mapping tool to show the dungeon-layout to the player. You would have to build that map manually.
-Therefore I decided to add a dungeon-engine where you construct rooms and connection via scripting. Then the map can be created automatically.
+Therefore I decided to add a dungeon-engine where you construct rooms and connection via scripting. Then the map can be created automatically.  
+See dungeon.js (engine) and dungeons.js (= example). 
 
 Pros
 * you dont need to write a passage for each scene

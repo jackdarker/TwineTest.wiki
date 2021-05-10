@@ -39,5 +39,5 @@ Common game-components
 * an outfit and equipment management
 * a Stats/Attributes- and Effects/States-System
 * (very basic) turnbased combat with text output 
-* dungeon-navigation plus map
+* [dungeon-navigation plus map] (https://github.com/jackdarker/TwineTest/wiki/dungeon-navigation-plus-map)
 * [deffered events/passages that are not immediatly shown ](https://github.com/jackdarker/TwineTest/wiki/deferred-events)

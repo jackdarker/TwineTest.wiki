@@ -28,6 +28,7 @@ Game-Save/-Load
 * [creating a modal save dialog similar to sugarcubes Save/Load-screen](https://github.com/jackdarker/TwineTest/wiki/creating-a-modal-save-dialog)
 * [add autosave feature](https://github.com/jackdarker/TwineTest/wiki/adding-autosave)
 * [restoring game-objects from json](https://github.com/jackdarker/TwineTest/wiki/Restoring-objects-from-Json) 
+* [disable save in a scene](https://github.com/jackdarker/TwineTest/wiki/disable-save-in-a-scene)
 
 Common game-components
 * where to store game-state and game-functions
@@ -38,4 +39,5 @@ Common game-components
 * an outfit and equipment management
 * a Stats/Attributes- and Effects/States-System
 * (very basic) turnbased combat with text output 
+* dungeon-navigation plus map
 * [deffered events/passages that are not immediatly shown ](https://github.com/jackdarker/TwineTest/wiki/deferred-events)

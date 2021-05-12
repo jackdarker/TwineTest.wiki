@@ -8,6 +8,7 @@ Working with HTML/CSS
 * [Debugging your story](https://github.com/jackdarker/TwineTest/wiki/Debugging-your-story)
 
 Adding features by javascript:
+* [custom event handler](https://github.com/jackdarker/TwineTest/wiki/custom-event-handler)
 * [organizing javascript sources](https://github.com/jackdarker/TwineTest/wiki/organizing-javascript-sources)
 * using images and other media
 * [stacking multiple images to create a grafical scenery without coding] (https://github.com/jackdarker/TwineTest/wiki/adding-images-and-other-media)

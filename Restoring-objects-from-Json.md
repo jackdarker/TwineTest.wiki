@@ -103,3 +103,10 @@ Instead I have to fix all subcomponents after rebuild of Character:
         `return(_x);`  
     `}; `  
 If character is a component of another supercomponent, we would have again to pull this relinking into the supercomponent :( 
+
+### Keep in mind
+If using this way of saving/loading, you should verify:
+* avoid cyclic references or use solution from above
+* minimize data stored in objects because they will bloat the save-file; instead of a property, you can declare data in a function  
+`get foo(){return "bar"; }`  
+* make sure no data-item is set to null because the reviver cannot restore null

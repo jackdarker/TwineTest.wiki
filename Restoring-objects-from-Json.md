@@ -109,4 +109,4 @@ If using this way of saving/loading, you should verify:
 * avoid cyclic references or use solution from above
 * minimize data stored in objects because they will bloat the save-file; instead of a property, you can declare data in a function  
 `get foo(){return "bar"; }`  
-* make sure no data-item is set to null because the reviver cannot restore null
+* make sure no data-item is set to null because the reviver cannot restore null; initialize data in the constructor but not to null

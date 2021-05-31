@@ -11,7 +11,7 @@ Adding features by javascript:
 * [custom event handler](https://github.com/jackdarker/TwineTest/wiki/custom-event-handler)
 * [organizing javascript sources](https://github.com/jackdarker/TwineTest/wiki/organizing-javascript-sources)
 * using images and other media
-* [stacking multiple images to create a grafical scenery without coding] (https://github.com/jackdarker/TwineTest/wiki/adding-images-and-other-media)
+* [stacking multiple images to create a grafical scenery without coding](https://github.com/jackdarker/TwineTest/wiki/adding-images-and-other-media)
 * using canvas for drawing dynamic images
 * [Links,Buttons and other interactives](https://github.com/jackdarker/TwineTest/wiki/Working-with-links,-buttons,-...)
 * [using plain links in replacement of passage-links](https://github.com/jackdarker/TwineTest/wiki/using-plain-links-instead-passage-notification)

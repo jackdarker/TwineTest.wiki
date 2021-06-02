@@ -70,3 +70,14 @@ The showDefferedEvent should generate a link to a passage that will move back to
 `<%} else { //or just continue with the next passage %>`  
 `[[Next|<%=window.gm.player.location%>]]</br>`  
 `<%}%>`
+
+Instead of adding the code like above to every passage, we could handle this in override of window.story.show:  
+* this function renders the next passage and I had it already overriden for the back-tracking logic
+* if there is a deffered event on the stack and
+    *  next passage without tag '_back','_nosave','_nodeffered'
+* push next passage and args onto onhold-stack
+* pop deffered event from stack, set args and show it
+* the deffered event should call 'continueStory' without parameters to pop 'next'-passage from onhold-stack and show it
+* if deffered event needs to branch to another passage, that should not be called directly beause you would loose memorized 'next'-passage!  
+Instead push it on the defferedstack, but at beginning. Then continueStory and it should be shown  (call continueStory(nextDefferedpassage,args)).  
+* calling a _back-passage (f.e. Inventory) while in deffered event should work. But keep in mind that deffered passage is called another time after back-tracking to it, so you might need add some logic here. 

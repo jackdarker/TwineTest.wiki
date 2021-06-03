@@ -90,8 +90,12 @@ To sum it up for deffered events:
 * branching to _back-passages is possible
 * if you need to call other passages they also have to be deffered events; use pushDeferredEvent("NextEvent",[],true) to insert them in the queue
 
-Calling a _back-passage (f.e. Inventory) while in deffered event works. But keep in mind that deffered passage is called another time after back-tracking to it, so you might need add some logic here if some game-state is manipulated.
+Calling a _back-passage (f.e. Inventory) while in deffered event works. But keep in mind that deffered passage is called another time after back-tracking to it, so you might need add some logic here if some game-state is manipulated.  
 F.e. I use them to change some player stats. To avoid doing this multiple times I do this:
 * pushDefferedEvent is called always with an non-null args-parameter (f.e. [1])
 * the code in the deffered passage checks if the args is not null, otherwise it does not exeute
 * after the code executes, the args are set to null
+If the code is used to generate a message on the screen, you need to add an workaround or it will be missing after back-tracking:  
+* after code execution store the message in window.story.state.tmp.msg
+* if the code execution is skipped pull the message from this variable
+* clear the variable before leaving the passage or the savegame gets bloated

@@ -1,3 +1,4 @@
+# What are deffered events
 The twine interactivity is based on action - reaction. The player clicks on a link and a passage is shown.  
 You might also add randomness to those passages through executed scripts that change whats printed to the screen.  
 
@@ -36,7 +37,8 @@ We have to be careful about this:
 F.e. the flow of passages for hair-grow could look like that:  
 [drink hair tonic]->[tonic doesnt work?]->[go to...] ...several days later...->[go to sleep] -> [wakeup] *! -> [take breakfast]  
 At the point *! we need to run the deferred event. Instead of showing [take breakfast], only [Next] is displayed and if the player clicks it, the events passage is shown. After clicking [Next] again, he returns to [wakeup].
- 
+
+# A simple solution 
 The most simple approach would be to setup a logic in each passage to check if a deferred event is waiting (a variable is set).  
 Then disable the normal content of the passage and display the event-content. Reset the variable and call the passage again to show the normal content.  
 `:: wakeup`  
@@ -51,6 +53,7 @@ Then disable the normal content of the passage and display the event-content. Re
 
 The drawback is that we would have to add this logic in all passages where the event should be able to intercept. And for every possible deffered event...
 
+# A more general solution 
 We could add the following code in the passages that can handle certain events and add some functions like pushDeferredEvent on a stack.  
 The hasDeferreEvent can check the current passage-name and also other conditions assigned to the event.  
 `:: wakeup`   
@@ -71,6 +74,7 @@ The showDefferedEvent should generate a link to a passage that will move back to
 `[[Next|<%=window.gm.player.location%>]]</br>`  
 `<%}%>`
 
+# A better solution
 Instead of adding the code like above to every passage, we could handle this in override of window.story.show:  
 * this function renders the next passage and I had it already overriden for the back-tracking logic
 * if there is a deffered event on the stack and next passage without tag '_back','_nosave','_nodeffered'
@@ -79,4 +83,15 @@ Instead of adding the code like above to every passage, we could handle this in 
 * the deffered event should call 'window.story.show' without parameters to pop 'next'-passage from onhold-stack and show it
 * if deffered event needs to branch to another passage, that should not be called directly beause you would loose memorized 'next'-passage!  
 Instead push it on the defferedstack, but at front. Then 'window.story.show("")' and it should be shown.  
-* calling a _back-passage (f.e. Inventory) while in deffered event should work. But keep in mind that deffered passage is called another time after back-tracking to it, so you might need add some logic here. 
+
+To sum it up for deffered events:
+* never branch to a normal passage using normal passage links
+* always use window.story.show("") to return to normal story-flow
+* branching to _back-passages is possible
+* if you need to call other passages they also have to be deffered events; use pushDeferredEvent("NextEvent",[],true) to insert them in the queue
+
+Calling a _back-passage (f.e. Inventory) while in deffered event works. But keep in mind that deffered passage is called another time after back-tracking to it, so you might need add some logic here if some game-state is manipulated.
+F.e. I use them to change some player stats. To avoid doing this multiple times I do this:
+* pushDefferedEvent is called always with an non-null args-parameter (f.e. [1])
+* the code in the deffered passage checks if the args is not null, otherwise it does not exeute
+* after the code executes, the args are set to null

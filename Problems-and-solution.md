@@ -42,4 +42,6 @@ Common game-components
 * (very basic) turnbased combat with text output 
 * [dungeon-navigation plus map](https://github.com/jackdarker/TwineTest/wiki/dungeon-navigation-plus-map)
 * [deffered events/passages that are not immediatly shown ](https://github.com/jackdarker/TwineTest/wiki/deferred-events)
+* bodymorphs
 * [player transformation over time](https://github.com/jackdarker/TwineTest/wiki/player-TF-over-time)
+* [rendering text: I/you/he/she](https://github.com/jackdarker/TwineTest/wiki/He-has-his-reason---I-have-my-reason)

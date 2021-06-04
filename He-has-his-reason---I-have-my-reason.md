@@ -19,3 +19,5 @@ My current solution:
 
 This requires a lookup-table with objects defining phrases replacements.  
 f.e. list['my'] = {def:'my',i:'my',you:'your',he:'his',she:'her', it:'its'};
+
+See window.gm.util.descFixer and window.gm.util.wordlist.

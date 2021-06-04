@@ -1,13 +1,13 @@
 ## A problem with description
-I have this outfit-system and the plan was to check the worn equipment and display a textual description of the character.
+I have this outfit-system and the plan was to check the worn equipment and display a textual description of the character.  
 "You wear an ugly hat and dense fur overs your body."
 The hat-outfit and also the fur-outfit will produce the substrings that then need to be glued together.
-* you wear an ugly hat
-* dense fur covers your body
-But those outfits can also be used by NPC and I want to be able to create the description with the same operations.
-But they need to be modified:
+* you wear an ugly hat  
+* dense fur covers your body  
+But those outfits can also be used by NPC and I want to be able to create the description with the same operations.  
+But they need to be modified:  
 * he wears a ugly hat
-* dense fur covers his body
+* dense fur covers his body  
 Note that we also have to be gender specific.
 
 My current solution:

@@ -17,5 +17,5 @@
 [Story Telling in general](https://github.com/jackdarker/TwineTest/wiki/Story-Telling-condensed)  
 [General concepts for IF](https://github.com/jackdarker/TwineTest/wiki/General-concepts-for-IF)  
 
-See here for some implementation details of this framework:  
+See here about my js-framework running in snowman!:  
 [problems & solutions](https://github.com/jackdarker/TwineTest/wiki/Problems-and-solution)  

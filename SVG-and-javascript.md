@@ -18,7 +18,8 @@ So my current workaround is like this:
 Example:   
 `//sample svg-html-generator`   
 `window.gm.images.wolf2 = function() {`     
-`    return('<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"><g id="wolf2">.....</svg>');`     
+`    return('<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"><g id="wolf2">.....</svg>');`
+`//notice that id="wolf2" is already set in the string`      
 `};`   
 `window.gm.printSceneGraphic=function() {`  
 ` var width=600,height=300;`  
@@ -28,7 +29,7 @@ Example:
 `  image.node.id='slug1'; //need to add a id for <use>`  
 `   var node = SVG(window.gm.images.wolf2()); //convert the SVG-string into a node`  
 `  if(node) node.addTo(draw.symbols()); // and add it to symbols`  
-`  draw.use('wolf2').move(-20, 20); //now we can use them`  
+`  draw.use('wolf2').move(-20, 20); //now we can use them refering to their id`  
 `  draw.use('slug1').move(20, 20);`  
 `  draw.use('wolf2').move(100, 20);`  
 `};`  

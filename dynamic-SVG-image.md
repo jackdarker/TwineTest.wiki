@@ -13,11 +13,12 @@ A text is added. Note that ax/ay is used instead move because this somehow messe
 It should have set text-anchor:middle; text-align:center; 
 There has to be a "layer1" in the source-svg that will hold the instanciated objects.  
 
+`var width=400,height=200,step=32; //step defines the gridsize of the map `  
 `draw = SVG().addTo('#canvas').size(width, height);`  
-`draw.rect(width, height).attr({ fill: '#303030'});`  
+`draw.rect(width, height).attr({ fill: '#303030'}); //background`  
 `var node = SVG(window.gm.images['template2']()); //get the source-svg`  
 `var group=node.find('#layer1')[0]; //fetch a layergroup by id to add to`  
-`var tmpl = node.find('#tmplRoom')[0];`  
+`var tmpl = node.find('#tmplRoom')[0]; //the template to instanciate, just to get "zero"`  
 `var ox= tmpl.cx(),oy=tmpl.cy(); //offset in pixel`  
 `var A1 = group.use('tmplRoom').attr({id:"Tile_A1"}).move(0, 0).addClass('roomFound');`  
 `var B2 = group.use('tmplRoom').attr({id:"Tile_B2"}).move(0, 20).addClass('roomVisited');`  

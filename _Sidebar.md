@@ -18,5 +18,5 @@
 [General concepts for IF](https://github.com/jackdarker/TwineTest/wiki/General-concepts-for-IF)  
 [Designing Puzzles](https://github.com/jackdarker/TwineTest/wiki/Designing-Puzzles)  
 
-See here about my js-framework running in snowman!:  
-[problems & solutions](https://github.com/jackdarker/TwineTest/wiki/Problems-and-solution)  
+See here about my js-framework running in snowman:  
+==> [problems & solutions](https://github.com/jackdarker/TwineTest/wiki/Problems-and-solution)  <==

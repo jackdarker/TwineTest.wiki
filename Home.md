@@ -14,6 +14,7 @@ Some links with information to twine/tweego/snowman
 http://twinery.org/cookbook/  
 https://videlais.github.io/snowman/2  
 http://underscorejs.org/  
+https://twinelab.net/twine-resources/#/
 
 Some links concerning writing IF  
 http://writeonsisters.com/writing-craft/outlining-method-2-active-beats-aka-show-dont-tell/

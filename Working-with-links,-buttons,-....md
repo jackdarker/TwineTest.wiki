@@ -7,6 +7,10 @@ This is done by toggling the hidden-attribute of the div.
 `return(elmt);`  
 `};`  
 
+Update: you can do it without that function just with inline code. The link will toggle the sibling-paragraph following up:
+<a0 id='no' onclick='(function($event){document.querySelector("#"+id+"~p").toggleAttribute("hidden");})(this);'>click here</a>
+<p hidden>toggles this text.</p>
+
 ## Show some text/img when clicking on an element
 Think of a shop: there are alot of products on the page symbolized by icons. When the player clicks on it a text should appear because it would take to much space to show all text at once.
 Create html:  

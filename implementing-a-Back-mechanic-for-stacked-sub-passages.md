@@ -52,7 +52,7 @@ When finally leaving the page, reset the flag to be able to get triggered again.
 
 `:: DngPC`  
 `You just triggered a trap! </br><div id='output'></div>`  
-`<a0 onclick='_done=false,window.story.show(window.story.state.DngSY.prevLocation)'>retreat</a>.   <!--when leaving the page, reset done!-->`  
+`<a0 onclick='_done=false,window.story.show(window.story.state.DngSY.prevLocation)'>retreat</a>. <!--when leaving the page, reset done!-->`  
 `<script>{var _triggered,_done,_x=window.gm.player.Stats.get("mystatMax").value-window.gm.player.Stats.get("mystat").value;`  
 `//notice the additional {} around the script to avoid pollution of global space`  
 `//and dont initilize _done & _triggered`  
@@ -62,6 +62,6 @@ When finally leaving the page, reset the flag to be able to get triggered again.
 `   } else { _triggered=false;}`  
 `}`  
 `if(_triggered){                      //if we return from back, we will just update the screen but dont recalculate`  
-`  window.gm.printOutput("That gas somehow clouds your mind, you need to get out of here ! </br> Your savageness increased.")`  
-`} else { window.gm.printOutput("Whatever the fumes should do, you dont notice any effect. But better get out of here quick.")`  
+`  window.gm.printOutput("That gas somehow clouds your mind, you need to get out of here !</br>")`  
+`} else { window.gm.printOutput("Whatever the fumes should do, you dont notice any effect.")`  
 `}}</script>`  

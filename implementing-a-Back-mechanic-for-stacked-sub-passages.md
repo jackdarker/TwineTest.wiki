@@ -45,3 +45,23 @@ Then override the window.story.show function to intercept _back-Links.
   `_origStoryShow.call(window.story,next, noHistory);`  
 `};`  
 
+## Careful with scripts in the passage you return to
+When returning from the Back-passage to your original passage, the code in this passage will be executed again.  
+We need to add a flag (_done) to memorize if the code was run once before and also memorize the result.
+When finally leaving the page, reset the flag to be able to get triggered again. Instead of a local flag you could of course use a variable in your game-data. 
+
+`:: DngPC`  
+`You just triggered a trap! </br><div id='output'></div>`  
+`<a0 onclick='_done=false,window.story.show(window.story.state.DngSY.prevLocation)'>retreat</a>.   <!--when leaving the page, reset done!-->`  
+`<script>{var _triggered,_done,_x=window.gm.player.Stats.get("mystatMax").value-window.gm.player.Stats.get("mystat").value;`  
+`//notice the additional {} around the script to avoid pollution of global space`  
+`//and dont initilize _done & _triggered`  
+`if(!_done) { _done=true;                                                     //if done is not initilized we run the calculation`  
+`   if(_x>=5){window.gm.player.Stats.increment("mystat",_x/3);`  
+`      _triggered=true;                                            //we might need to memorize the result of calculation`  
+`   } else { _triggered=false;}`  
+`}`  
+`if(_triggered){                      //if we return from back, we will just update the screen but dont recalculate`  
+`  window.gm.printOutput("That gas somehow clouds your mind, you need to get out of here ! </br> Your savageness increased.")`  
+`} else { window.gm.printOutput("Whatever the fumes should do, you dont notice any effect. But better get out of here quick.")`  
+`}}</script>`  

@@ -10,7 +10,7 @@ Now we can reference it in other svg-nodes. Notice that the #id needs to be uniq
 `  <use xlink:href="#circ" style="fill:gray;stroke:black!important;"></use>`  
 `</svg>`  
 
-Or if you need to refer to an external file:  
+For an external file we just have to prepend filename:  
 `<svg><use xlink:href="test-ext-svgdefs.svg#icon-pencil"/></svg>`  
 
 How about styling, f.e. changing the fill-color?  

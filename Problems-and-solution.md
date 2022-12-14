@@ -19,6 +19,7 @@ Adding features by javascript:
 * using canvas for drawing dynamic images
 * [SVG and javascript](https://github.com/jackdarker/TwineTest/wiki/SVG-and-javascript)
 * [SVG and javascript#2](https://github.com/jackdarker/TwineTest/wiki/SVG-and-javascript%232)
+* [embedding JS in SVG](https://github.com/jackdarker/TwineTest/wiki/SVG-and-javascript%233)
 * [reuse and style SVG](https://github.com/jackdarker/TwineTest/wiki/reusing-and-restyling-inline-SVG)
 * [dynamic SVG creation](https://github.com/jackdarker/TwineTest/wiki/dynamic-SVG-image)
 * [Links,Buttons and other interactives](https://github.com/jackdarker/TwineTest/wiki/Working-with-links,-buttons,-...)

@@ -1,4 +1,4 @@
-If you inline SVG in HTML, you can also place scriptcode inside the SVG.  
+If you inline SVG in HTML, you can also place scriptcode inside the SVG, f.e. to force a color change or hide parts.  
 But how to trigger it as we cant call it directly?  
 Below is a page with a button and SVG with 2 rects. The second rect uses onmouseover to modify style. But we need more direct control.   
 The button should somehow call makeGreen inside the SVG to change color of one of those rects.   

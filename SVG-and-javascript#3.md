@@ -49,8 +49,8 @@ Add this function to toggle visibility of ome element (per ID):
 `function toggleVisible(id){const elmt = document.getElementById(id);`  
 `var x=window.getComputedStyle(elmt).getPropertyValue('visibility');`  
 `elmt.style.visibility=(x==='hidden')?"visible":"hidden";}`  
-or for multiple elements sharing the same data-label attribute
-function toggleVisible2(label){const elmt = document.querySelectorAll('[data-label='+label+']);  
-var x=window.getComputedStyle(elmt[0]).getPropertyValue('visibility');
-var visib=(x==='hidden')?'visible':'hidden';
-elmt.forEach((x)=>x.style.visibility=visib);}
+or for multiple elements sharing the same data-label attribute  
+`function toggleVisible2(label){const elmt = document.querySelectorAll('[data-label='+label+']);  `  
+`var x=window.getComputedStyle(elmt[0]).getPropertyValue('visibility');`  
+`var visib=(x==='hidden')?'visible':'hidden';`  
+`elmt.forEach((x)=>x.style.visibility=visib);}`  

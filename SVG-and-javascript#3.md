@@ -41,6 +41,11 @@ Then, in html-JS we can use DOM to get a ref to the SVG which now provides makeG
 `</svg>`  
 `  //somewhere in your html-page:`  
 `<script>function foo(){`
-`     const _svg=document.getElementById("svg5");_svg.makeGreen();}`  
+`     const _svg=document.getElementById("svg5");_svg.makeGreen();}  //or _svg=document.documentElement ?!`  
 `</script>`  
 `</body></html>`  
+
+Add this function to toggle visibility:  
+`function toggleVisible(id){const elmt = document.getElementById(id);`  
+`var x=window.getComputedStyle(elmt).getPropertyValue('visibility');`  
+`elmt.style.visibility=(x==='hidden')?"visible":"hidden";}`  

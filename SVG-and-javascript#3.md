@@ -1,5 +1,21 @@
-If you inline SVG in HTML, you can also place scriptcode inside the SVG, f.e. to force a color change or hide parts.  
-But how to trigger it as we cant call it directly?  
+You can also place scriptcode inside the SVG, f.e. to force a color change or hide parts.   
+This will not work if the svg is embedded as image as the script is supressed for security. Only inlining works!  
+
+Add a script-node somewhere in svg. Functions you define here can be called from the svg-elements   
+`<circle ... onclick="foo();"/>  `
+`(//<!CDATA[[..//]]`)  
+`<script>//<![CDATA[`  
+`   function foo(){alert("Alert!");}`  
+`    //]]></script>`  
+
+You should encapsulate the script in javascript-comment+xml-CDATA or XML-parser might have issues if there are certain characters in your code.
+
+Inkscape sometimes prepends "svg:" to the nodenames (<svg:svg><svg:g>...</svg:g>). This also seems to break the script.   
+Make sure that the followwing attributes are present in the top svg-node. I'm not sure if this solves it?!  
+`xmlns="http://www.w3.org/2000/svg"`  
+`xmlns:svg="http://www.w3.org/2000/svg"`
+
+Also the script is not accessible from outside by default, we need to expose the functions: 
 Below is a page with a button and SVG with 2 rects. The second rect uses onmouseover to modify style. But we need more direct control.   
 The button should somehow call makeGreen inside the SVG to change color of one of those rects.   
 To make makeGreen accessible, we attach it to the svg itself. This is done in the SVG script which is called once at pageload ("this" is "window" not the svg!).  
@@ -23,7 +39,7 @@ Then, in html-JS we can use DOM to get a ref to the SVG which now provides makeG
 `   ctrl.makeGreen=makeGreen;`  
 `  //]]></script>`  
 `</svg>`  
-`  `  
+`  //somewhere in your html-page:`  
 `<script>function foo(){`
 `     const _svg=document.getElementById("svg5");_svg.makeGreen();}`  
 `</script>`  

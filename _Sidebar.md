@@ -16,7 +16,7 @@
 
 [Story Telling in general](https://github.com/jackdarker/TwineTest/wiki/Story-Telling-condensed)  
 [General concepts for IF](https://github.com/jackdarker/TwineTest/wiki/General-concepts-for-IF)  
-[Scenes & Sequels](https://github.com/jackdarker/TwineTest/wiki/Scesnes-&-Sequels)
+[Scenes & Sequels](https://github.com/jackdarker/TwineTest/wiki/Scenes-&-Sequels)  
 [Designing Puzzles](https://github.com/jackdarker/TwineTest/wiki/Designing-Puzzles)  
 
 See here about my js-framework running in snowman:  

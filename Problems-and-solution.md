@@ -13,6 +13,7 @@ Working with javascript
 * [Debugging your story](https://github.com/jackdarker/TwineTest/wiki/Debugging-your-story)
 * [development/debug-build](https://github.com/jackdarker/TwineTest/wiki/Build-for-development-deployment)
 * [organizing javascript sources](https://github.com/jackdarker/TwineTest/wiki/organizing-javascript-sources)
+* [Adding js-modules](https://github.com/jackdarker/TwineTest/wiki/Adding-js-modules)
 
 Adding features by javascript:
 * [custom event handler](https://github.com/jackdarker/TwineTest/wiki/custom-event-handler)

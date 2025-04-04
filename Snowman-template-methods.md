@@ -6,13 +6,14 @@ Imagine you want to output a text on your webpage that states the name of the pl
 But maybe the player can enter any name when starting a game. So you have to somehow modify this static text and for example replace Ratchel with a value stored in javascript variable.
 
 And this is where those template methods come into play.  
-There are actually 2 forms that look like that:
+There are actually 3 forms that look like that:
 
 `<% fooBar();fooMoo(); %>`  
 `<%= fooMoo()%>`  
-
+`<%- fooMoo()%>`  
 The first form will run the javascriptcode in between <% and %> as soon as the story-passage is rendered as html.  
-The second form will run the javascriptcode and then insert the result of the code into the rendered html right at the position where it is stated.  
+The second form will run the javascriptcode and then insert the result of the code into the rendered html right at the position where it is stated.
+The third form will do like the second but will escape html-tokens before render, f.e. replace < with &lt.  
 
 So we can for our example simply write (assuming that we have created a variable playername in the object window.story.state.vars and assigned a value to it):  
     `"The players name is <%= window.story.state.vars.playername%>."`  
@@ -58,3 +59,9 @@ In our example this means:
 * the storyformat will search for templates from top to bottom and will execute their code in that order
 * the function foo is executed when the page is shown
 * but at this moment the playername in the output-line was already replaced. So you will get the name before the execution of foo !
+
+Note about defining functions for use in templates:
+Within <%...%> you cannot call functions/variables that are defined in the <script>-section of the passage (because the script is not yet compiled).  
+You have to define the function inside <%...%>. You dont need to define the function again if you want to use it in other templates in THIS passage.
+Each passage has its own context. If Passage A calls <%=window.story.render("PassageB")%> and PassageB has <% function foo(){return("x");}%>, only PassageB can access foo(). But PassageA can savely define its own function foo without the risk overwriting foo from PassageB.
+A template can call functions attached to window.story.state or other global data (window....)
